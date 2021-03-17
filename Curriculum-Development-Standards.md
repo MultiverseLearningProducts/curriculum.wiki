@@ -8,15 +8,17 @@
 
 # Topics
 Each topic will have the following headings:
-## Learning Objectives
-## Pre-requisites
-## Lesson
-## Assignment
-### Assignment extension tasks
-## Additional resources
+|**Heading**|**HTML Heading Level**|**Definition**|
+|-----------|---------|--------------|
+|Topic Name|1||
+|Learning Objectives|2||
+|Pre-requisites|2||
+|Lesson|2||
+|Assignment|2||
+|Assignment extension tasks|3||
+|Additional resources|2||
 
-# Example of a Topic
-See [Basic SQL Commands](https://multiverselearningproducts.github.io/curriculum/Bootcamp/Unit-2-Databases/0.2.1-Basic_SQL_Commands.html#java)
+For an example, see [Basic SQL Commands](https://multiverselearningproducts.github.io/curriculum/Bootcamp/Unit-2-Databases/0.2.1-Basic_SQL_Commands.html#java)
 
 # Writing style
 * Prefer the use of 'we' rather than 'I'
