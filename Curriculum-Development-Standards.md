@@ -29,15 +29,14 @@ For an example, see [Basic SQL Commands](https://multiverselearningproducts.gith
 Each page should be checked using the SiteImprove Chrome plugin and Lighthouse
 * contrast ratios must be sufficient (including in code snippets)
 * use ordered lists where order is important
-* all images must have alt tags e.g.
+* all images must have alt tags which example what the image is portraying to non visual users e.g.
 > `![UML Class Diagram showing Restaurant, Menu and MenuItem classes and attributes](https://user-images.githubusercontent.com/1316724/111300668-3ed7d980-8649-11eb-99b2-5a842259c4ed.png)`
 
 * understand when to use `<b></b>` versus `<em></em>` versus `<strong></strong>` - see https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong
-
-* All images must have alt tags which describe what the image is portraying as per https://webaim.org/techniques/alttext/
 * Do not rely on color as a navigational tool or as the sole way to differentiate items
 * Do not use images containing text as it’s not possible to resize the text in the image and screen readers cannot read text which is part of an image
 * Videos must have captioning hence prefer the use of You Tube videos which enable close captioning
+* Embedded slides - how to make accessible?!
 
 # General non-functional requirements
 * icons / pictures must come from non-copyrighted sources (or paid for content)
