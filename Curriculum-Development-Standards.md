@@ -24,7 +24,10 @@ For an example, see [Basic SQL Commands](https://multiverselearningproducts.gith
 * Prefer the use of 'we' rather than 'I'
 * UK/US spelling?
 * Keep sentences and paragraphs short. Aim for around 25 words or less per sentence.
+
+# Diversity & Inclusion
 * Consider Diversity and Inclusion with all content (including assignments and images/icons)
+* Use imagery and icons which reflects diversity & inclusion
 
 # Accessibility
 Each page should be checked using the SiteImprove Chrome plugin and Lighthouse
@@ -33,7 +36,10 @@ Each page should be checked using the SiteImprove Chrome plugin and Lighthouse
 * all images must have alt tags which example what the image is portraying to non visual users e.g.
 > `![UML Class Diagram showing Restaurant, Menu and MenuItem classes and attributes](https://user-images.githubusercontent.com/1316724/111300668-3ed7d980-8649-11eb-99b2-5a842259c4ed.png)`
 
-* understand when to use `<b></b>` versus `<em></em>` versus `<strong></strong>` - see https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong
+* understand when to use `<b></b>` versus `<em></em>` versus `<strong></strong>` 
+  * The <strong> element is for content that is of greater importance eg. <p>Before proceeding, <strong>make sure you put on your safety goggles</strong>
+  * the <b> element is used to draw attention to text without indicating that it's more important. Use the <b> for cases like keywords in a summary, product names in a review, or other spans of text whose typical presentation would be boldfaced (but not including any special importance).
+  * the <em>element is used to change the meaning of a sentence as spoken emphasis does ("I love carrots" vs. "I love carrots"),
 * Do not rely on color as a navigational tool or as the sole way to differentiate items
 * Do not use images containing text as it’s not possible to resize the text in the image and screen readers cannot read text which is part of an image
 * Videos must have captioning hence prefer the use of You Tube videos which enable close captioning
