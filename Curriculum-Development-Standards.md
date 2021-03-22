@@ -46,7 +46,7 @@ Each page should be checked using the SiteImprove Chrome plugin and Lighthouse
 * Embedded slides - how to make accessible?!
 
 # General non-functional requirements
-* icons / pictures must come from non-copyrighted sources (or paid for content)
+* icons / pictures must come from non-copyrighted sources (or paid for content) e.g. Unsplash
 * all content must be accessible to users using screen readers / other visual impairments
 * the Table of Contents must be easy to navigate
 * a consistent tone of voice/writing style must carry through (first/3rd person etc)
