@@ -23,7 +23,6 @@ For an example, see [Basic SQL Commands](https://multiverselearningproducts.gith
 # Writing style
 * Prefer the use of 'we' rather than 'I'
 * UK/US spelling?
-* Keep sentences and paragraphs short. Aim for around 25 words or less per sentence.
 
 # Diversity & Inclusion
 * Consider Diversity and Inclusion with all content (including assignments and images/icons)
