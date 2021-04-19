@@ -98,13 +98,15 @@
 
 1. Object Relational Mapping Relationships (not part 2)
 1. remind everyone of the family tree exercise!
-1. Bring it all together tests, code, SQL DB ORM pattern is language agnostic!
+1. Bring it all together tests, code, SQL DB ORM pattern is language-agnostic!
 
 ## 0.3.9
 
 1. This is more of an extension to just learn the Sequelize API
 
+## test
 
+1. [ ] Need to write an end of unit test
 
 
 
