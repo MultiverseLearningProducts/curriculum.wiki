@@ -1,5 +1,5 @@
 ### General comments
-1. Decide what are Bootcamp pre-reqs and require apprentices to complete these remotely (maybe as e-learning in a specific week before Bootcamp?). This could include content from https://www.freecodecamp.org/learn/responsive-web-design/ (HTML, CSS, Flex & Grid and async JS?). Spoon feeding.
+1. Decide what are Bootcamp pre-reqs and require apprentices to complete these remotely (maybe as e-learning in a specific week before Bootcamp?). This could include content from https://www.freecodecamp.org/learn/responsive-web-design/ (HTML, CSS, Flex & Grid and async JS?). 
 2. Slides - do we want these as well and if so, do we have slides per lesson or per unit? I don't want to create my own :-) What is the purpose of the notes?
 3. Can we include offline learning video content to make the 5 weeks less onerous? And to allow apprentices to re-listen to lessons. Some of my 'additional resources' attempted to find videos which helped explain things in a simple way that apprentices could listen to and rewind.
 5. Determine which assignments are 'graded' (I reviewed Scooter Hire, Restaurant & Airport)
