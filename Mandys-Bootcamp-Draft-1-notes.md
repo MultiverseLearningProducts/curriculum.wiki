@@ -14,7 +14,6 @@
 12. Common icons / formatting for questions/in groups (e.g. Objects in Airport Domain, Basic SQL Commands)
 13. Fix 'TODOs'
 14. Images need copyrighting checking, alt tags etc, also need relocating from swe Issues?
-15. Common icons for indicating off-line learning/breakout rooms etc
 
 ## Lesson specific comments
 
