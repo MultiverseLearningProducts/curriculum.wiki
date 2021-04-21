@@ -108,6 +108,23 @@
 
 1. [ ] Need to write an end of unit test
 
+## 0.4.1
 
+1. We don't mention @font-face could that be added for completeness
+1. The assignment seems very easy
+1. Where does the email template come from?
+
+## 0.4.2
+
+1. Is it worth going into the cascading algorithm to explain what will override what?
+1. OK this is touched on in the section on classes and ids - there are two ideas going on they are somewhat mixed together can we separate them out?
+1. I like the stuff around unit size because it is professional advice on best practices and feels like value add.
+1. coach notes on how to use the fiddles when delivering as it may not be clear how to leverage these examples
+
+## 0.4.3
+
+WIP
+
+## 0.4.4
 
 
