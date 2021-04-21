@@ -1,3 +1,5 @@
+For reference, [this is the TTA Curriculum](https://docs.google.com/document/d/12hbsBXmAa967MGI6qrwkQnwoGB-aa_w2drH79WfiTRY/edit?usp=sharing).
+
 |**Pre-requisite**|**How to learn**|**Comments**|
 |-----------------|----------------|------------|
 |Basic HTML|https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5|
